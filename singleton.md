@@ -124,7 +124,17 @@ public class Runtime {
 
 ## singlton in spring
 spring 中 bean 的scope默认就是singleton的\
-但是与我们上面直接设计单例类不同,spring的单例指的是我们从spring容器`retrieve`实例时,每次都得到同一个对象
+但是与我们上面直接设计单例类不同,spring的单例指的是我们从spring容器`retrieve`实例时,每次都得到同一个对象.\
+其实现是使用的注册表的方式,将对象放入map缓存起来
+```java
+package org.springframework.beans.factory.support;
+public abstract class FactoryBeanRegistrySupport extends DefaultSingletonBeanRegistry {
+
+	/** Cache of singleton objects created by FactoryBeans: FactoryBean name --> object */
+	private final Map<String, Object> factoryBeanObjectCache = new ConcurrentHashMap<>(16);
+    ....
+}
+```
 
 
 
