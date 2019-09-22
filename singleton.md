@@ -93,6 +93,9 @@ EnumSingleton.class.getModifiers() 值为0x4001 对应修饰符public final enum
 
 ## singleton in JDK
 ```java
+/**
+ * 标准的懒汉式singleton
+ **/
 public class Runtime {
     private static Runtime currentRuntime = new Runtime();
 
