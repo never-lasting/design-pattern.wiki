@@ -93,6 +93,7 @@ EnumSingleton.class.getModifiers() 值为0x4001 对应修饰符public final enum
 
 ## singleton in JDK
 ```java
+package java.lang;
 /**
  * 标准的懒汉式singleton
  **/
@@ -120,6 +121,10 @@ public class Runtime {
     ...other methods...
 }
 ```
+
+## singlton in spring
+spring 中 bean 的scope默认就是singleton的\
+但是与我们上面直接设计单例类不同,spring的单例指的是我们从spring容器`retrieve`实例时,每次都得到同一个对象
 
 
 
