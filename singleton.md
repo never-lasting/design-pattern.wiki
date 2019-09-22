@@ -87,7 +87,8 @@ EnumSingleton.class.getModifiers() 值为0x4001 对应修饰符public final enum
 |TRANSIENT| 0x00000080|ENUM|0x00004000|
 |NATIVE | 0x00000100|MANDATED|0x00008000|
 
-
-
+**`枚举反序列化时得到原单一实例,不会产生新对象`**\
+最后通过java.lang.Enum#valueOf(Class<T> enumType,String name)获得枚举实例
+细节阅读java.io.ObjectInputStream#readObject
 
 
