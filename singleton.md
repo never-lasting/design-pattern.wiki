@@ -13,7 +13,7 @@ com.johnny.pattern.build.singlton包有具体实现
 |  静态内部类 |   √    |    √   |
 |  枚举方式 |   √    |       |
 ## 为什么推荐枚举方式
-> 使用枚举实现单例的方法虽然还没有广泛采用，但是单元素的枚举类型已经成为实现Singleton的最佳方法。  --《Effective Java》 by Josh Bloch
+> 使用枚举实现单例的方法虽然还没有广泛采用，但是单元素的枚举类型已经成为实现Singleton的最佳方法。  --《Effective Java》 by Josh Bloch<br/>
 在com.johnny.pattern.build.singlton.HungrySingletonTest中有两个测试分别指出单例模式要注意的问题
 1. 构造器私有并不能完全阻止外部创建对象  --反射
 ```java
