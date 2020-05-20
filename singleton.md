@@ -131,6 +131,7 @@ package org.springframework.beans.factory.support;
 public class DefaultSingletonBeanRegistry extends SimpleAliasRegistry implements SingletonBeanRegistry {
     /** Cache of singleton objects created by FactoryBeans: FactoryBean name --> object */
     private final Map<String, Object> singletonObjects = new ConcurrentHashMap<>(256);
+......
 }
 ```
 
