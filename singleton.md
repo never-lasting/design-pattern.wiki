@@ -128,11 +128,9 @@ spring 中 bean 的scope默认就是singleton的\
 其实现是使用的注册表的方式,将对象放入map缓存起来
 ```java
 package org.springframework.beans.factory.support;
-public abstract class FactoryBeanRegistrySupport extends DefaultSingletonBeanRegistry {
-
-	/** Cache of singleton objects created by FactoryBeans: FactoryBean name --> object */
-	private final Map<String, Object> factoryBeanObjectCache = new ConcurrentHashMap<>(16);
-    ....
+public class DefaultSingletonBeanRegistry extends SimpleAliasRegistry implements SingletonBeanRegistry {
+    /** Cache of singleton objects created by FactoryBeans: FactoryBean name --> object */
+    private final Map<String, Object> singletonObjects = new ConcurrentHashMap<>(256);
 }
 ```
 
